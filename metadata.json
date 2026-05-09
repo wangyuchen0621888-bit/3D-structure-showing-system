@@ -1,0 +1,8 @@
+{
+  "name": "HoloVis - Holographic Structure Disassembly",
+  "description": "Real-time hand gesture controlled 3D holographic model visualizer.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
